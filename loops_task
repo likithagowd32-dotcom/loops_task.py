@@ -1,0 +1,58 @@
+# Python Loop Demonstration Script
+
+# 1. For loop: print numbers 1 to 100
+print("Numbers from 1 to 100:")
+for i in range(1, 101):
+    print(i, end=" ")
+print("\n")
+
+# 2. While loop: countdown timer
+print("Countdown Timer:")
+count = 10
+while count > 0:
+    print(count)
+    count -= 1
+print("Done!\n")
+
+# 3. break and continue
+print("Break and Continue Example:")
+for i in range(1, 11):
+    if i == 5:
+        break
+    if i == 3:
+        continue
+    print(i)
+print()
+
+# 4. Iterate over string
+print("Iterating over string:")
+word = "Python"
+for char in word:
+    print(char)
+print()
+
+# 5. Multiplication table
+print("Multiplication Table of 5:")
+for i in range(1, 11):
+    print("5 x", i, "=", 5 * i)
+print()
+
+# 6. Range with steps
+print("Even numbers using range:")
+for i in range(2, 21, 2):
+    print(i, end=" ")
+print("\n")
+
+# 7. Loop with condition
+print("Odd or Even:")
+for i in range(1, 6):
+    if i % 2 == 0:
+        print(i, "is Even")
+    else:
+        print(i, "is Odd")
+
+# 8. Real-world example
+print("\nStudent Attendance:")
+students = ["Ram", "Sita", "Arjun"]
+for s in students:
+    print(s, "is present")
